@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: alpesnews-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/alpesnews_db
+    username: postgres
+    password: 2505
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: AlpesNewsSecretKeyForJWTTokenGenerationMustBeLongEnough2024
+    expiration: 86400000
+
+logging:
+  level:
+    com.neonnews: DEBUG
